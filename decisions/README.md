@@ -1,3 +1,9 @@
-# Architecture decisions
+# Why we made these decisions
 
-Record decision, context, alternatives, consequences, status and date. Initial agreed direction: separate frontend/backend repos; separate infrastructure/delivery repos; Helm in MVP; single low-cost K3s node; no load balancer; Harness first subject to feasibility; documentation in Vidya. Revisit as learning progresses.
+Use this folder to record the reasoning behind architecture choices, so we remember why we did something when we come back to it later.
+
+For each decision, note the date, what problem we were trying to solve, the options we considered, what we chose, the trade-offs and whether the decision still stands.
+
+So far we've agreed to keep the frontend and backend separate, split infrastructure from delivery, include Helm from the start, use one low-cost K3s node and avoid a load balancer. Harness is our first choice if it proves suitable, and Vidya is where we'll document everything.
+
+We can revisit any of these choices as we learn.
