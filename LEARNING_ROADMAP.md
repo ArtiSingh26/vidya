@@ -1,20 +1,22 @@
 # Learning roadmap
 
-Work in small tickets, not a fixed calendar. Each milestone requires a working demonstration and a short explanation in the learner's own words.
+There's no fixed deadline for this project. We'll work through small tasks and move on when we can demonstrate that something works and explain why.
 
-| Milestone | Hands-on task | Completion evidence |
+| Step | What we'll do | How to check it |
 |---|---|---|
-| 1. Git and setup | Check device permissions; create repos, clone, branch, PR, merge | PR and local tools verified |
-| 2. Application | Run simple frontend/backend/database; exercise CRUD and health | Successful API and UI operations |
-| 3. Docker | Write Dockerfiles, build/run/tag both images; inspect logs | Repeatable builds |
-| 4. Compose | Wire services, environment and persistent volume | Local CRUD survives restart |
-| 5. Kubernetes | Deploy locally; learn pods, services, DNS, ConfigMaps, Secrets, probes and PVCs | kubectl output and working port-forward |
-| 6. Helm | Convert manifests to charts, values and separate releases | Install, upgrade and rollback |
-| 7. AWS/Terraform | Configure personal AWS access, budgets, remote state, EC2/ECR/VPC/IAM/EBS; bootstrap K3s | Reviewed plan, apply, connectivity and cleanup evidence |
-| 8. CI with Harness | Configure connectors and execution; PR triggers, tests, quality gates, images tagged by commit and pushed to ECR on merge | Two independent successful pipelines and one blocked failure |
-| 9. CD | Deploy exact CI artifact via Helm, verify readiness and smoke tests, rollback | Release traceability and rollback demonstration |
-| 10. Troubleshooting | Complete failure exercises and independently repeat full lifecycle | Incident notes, working recovery and cost review |
+| 1. Git and setup | Check laptop permissions, install tools, create repos, clone, branch and merge a PR | Tools work and a PR has been merged |
+| 2. Application | Run the UI, API and database; try task operations and the health endpoint | Both the UI and API work |
+| 3. Docker | Write both Dockerfiles, build and tag images, run containers and read logs | Builds can be repeated |
+| 4. Compose | Connect all three services, configure environment variables and add storage | Tasks survive a local restart |
+| 5. Kubernetes | Deploy locally and learn pods, services, DNS, ConfigMaps, Secrets, probes and PVCs | kubectl shows healthy workloads and port-forward works |
+| 6. Helm | Turn manifests into charts, values and separate releases | Install, upgrade and roll back |
+| 7. AWS and Terraform | Set up personal AWS access, budgets, remote state, EC2, ECR, VPC, IAM and EBS; install K3s | Review a plan, apply it, verify access and demonstrate cleanup |
+| 8. Harness CI | Set up connectors and execution, PR triggers, tests and quality gates; tag images by commit and push to ECR after merge | Both independent pipelines pass, and a bad change is blocked |
+| 9. CD | Deploy the exact CI artifact through Helm, check readiness and run smoke tests | Trace a release to its artifact and roll it back |
+| 10. Troubleshooting | Work through the failure exercises and repeat the lifecycle independently | Incident notes, successful recovery and cost review |
 
-CI emphasis: source checkout, runner/agent execution, dependency caching, test reports, exit codes, immutable artifacts, image tags/digests, secrets, triggers and reusable pipeline logic. Start with simple pipelines; abstract duplication after both work. Avoid rebuilding an artifact during deployment.
+## Spend extra time on CI
 
-For every milestone record: objective, commands used, evidence, problems, lessons, cleanup and next action. Do not mark complete merely because an AI generated the code.
+Learn what happens during checkout, where the runner or agent executes, how dependency caching works, how test reports and exit codes affect a build, and how image tags, digests, secrets and triggers are handled. Start with two simple pipelines. Once both work, look at reusable pipeline logic. Don't rebuild an artifact when deploying it.
+
+After each step, jot down what you tried, the commands you used, what worked, what went wrong, what you learned, any cleanup and what to do next. Include evidence. Generating code with AI is not enough to mark a step complete.
