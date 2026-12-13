@@ -39,7 +39,7 @@ services:
 
 ## Ask your AI mentor
 
-> Help me build the complete Setu Compose file incrementally from the actual Dockerfiles. Explain DNS, ports, networks, healthchecks, volumes and the distinction between depends_on and readiness. Guide me through matching the Nginx proxy path to Karya. Keep secrets in an ignored .env file.
+> Help me build the complete Setu Compose file incrementally using the actual Dockerfiles, which I can share if GitHub access is unavailable. Tell me the expected sibling directory layout, give me copyable compose.yaml and Nginx edits, and identify which repository each belongs in. Walk me through running Compose and testing CRUD in my browser. Explain DNS, ports, networks, healthchecks, volumes and depends_on versus readiness. Ask me for redacted results, not secret-expanded configuration. Keep secrets in an ignored .env file.
 
 ## Checkpoint
 

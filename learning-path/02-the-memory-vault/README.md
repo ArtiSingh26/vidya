@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS tasks (
 
 ## Ask your AI mentor
 
-> Guide me through running PostgreSQL in Docker with a named volume and a local-only port. Help me create a migration and connect Karya with an environment variable and parameterised SQL. Explain the difference between health and readiness. Give me a safe test database setup and show how to avoid committing secrets.
+> Guide me through running PostgreSQL in Docker with a named volume and a local-only port. Give me commands for my shell, and tell me where to create the migration and database connection code. Ask for the relevant committed or local Karya files before suggesting edits. Explain parameterised SQL, health versus readiness and a safe disposable test database setup. I'll run each step and share redacted results. Never ask me to paste my database password or connection string containing credentials.
 
 ## Checkpoint
 

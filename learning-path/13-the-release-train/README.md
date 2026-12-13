@@ -32,7 +32,7 @@ helm -n shilpa history rupa
 
 ## Ask your AI mentor
 
-> Help me implement Harness CD using my exact CI artifact and Helm charts. Walk me through services, environments, delegate permissions, artifact selection, deployment verification and rollback. Show how to run smoke tests privately. Don't guess Harness YAML; use the supported configuration for my account.
+> Help me implement Harness CD using my exact CI artifact and Helm charts. Ask for the relevant chart values, image reference and redacted pipeline configuration rather than assuming access to my runtime. Walk me through the browser settings for services, environments, delegate permissions, artifact selection, deployment verification and rollback. Give me any commands or YAML changes to apply myself and wait for my reported result. Show how to run smoke tests privately. Don't guess Harness YAML; use the supported configuration for my account.
 
 ## Checkpoint
 

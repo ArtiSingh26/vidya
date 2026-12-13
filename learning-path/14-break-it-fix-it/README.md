@@ -29,7 +29,7 @@ helm -n shilpa history karya
 
 ## Ask your AI mentor
 
-> Give me one safe troubleshooting challenge from Vidya without telling me the answer. Let me form a hypothesis and ask for evidence. Provide hints only as needed. After recovery, help me write a short incident note with root cause, prevention and proof of fix.
+> Give me one safe troubleshooting challenge from Vidya without telling me the answer. I am operating the lab myself while chatting with you in my browser. Let me form a hypothesis and ask me for specific redacted evidence, such as a log excerpt, command output or screenshot. Give me diagnostic commands with their context and provide hints only as needed. Do not claim to have inspected my local machine. After I verify recovery, help me write a short incident note with root cause, prevention and proof of fix.
 
 ## Checkpoint
 

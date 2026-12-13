@@ -32,7 +32,7 @@ kubectl -n shilpa port-forward svc/rupa 8080:80
 
 ## Ask your AI mentor
 
-> Teach me Kubernetes by helping me write one manifest at a time: PostgreSQL storage and service, then Karya, then Rupa. Explain labels/selectors, DNS, secrets, probes and how to inspect events. Don't jump to Helm yet. Use my actual images and database contract.
+> Teach me Kubernetes by helping me write one manifest at a time: PostgreSQL storage and service, then Karya, then Rupa. Give each manifest a file path in Setu and explain labels/selectors, DNS, secrets, probes and how to inspect events. Tell me how to check the cluster context, apply each manifest and verify the result. I'll execute the commands locally and report the output before we continue. Don't jump to Helm yet. Use my actual images and database contract, asking for relevant files if needed.
 
 ## Checkpoint
 

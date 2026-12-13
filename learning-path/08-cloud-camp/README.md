@@ -26,7 +26,7 @@ aws ec2 describe-availability-zones --region eu-west-1
 
 ## Ask your AI mentor
 
-> Walk me through AWS account safety and the smallest cloud design for Shilpa. Check current Ireland region pricing and Harness delegate requirements before recommending an instance. Explain IAM, VPC, subnet, security group, ECR, EBS and S3 in plain English. Ask me before any paid resource is created.
+> Walk me through AWS account safety and the smallest cloud design for Shilpa. I'll use the AWS console in my browser and run AWS CLI commands myself. Tell me which pages or settings to open, what to select and how to verify it. Check current Ireland region pricing and Harness delegate requirements before recommending an instance. Explain IAM, VPC, subnet, security group, ECR, EBS and S3 in plain English. Ask for redacted screenshots if the console differs. Do not create or instruct me to create paid resources without reviewing costs and getting my approval.
 
 ## Checkpoint
 

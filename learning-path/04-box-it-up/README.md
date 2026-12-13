@@ -32,7 +32,7 @@ CMD ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "
 
 ## Ask your AI mentor
 
-> Review the actual Karya and Rupa repo structures, then tutor me through each Dockerfile line by line. Help me write .dockerignore, build with a version tag, inspect logs and diagnose one intentional build failure. Explain image versus container and what EXPOSE actually does.
+> Help me review Karya and Rupa before writing their Dockerfiles. If you have GitHub access, inspect the correct branches; otherwise ask me for the directory listings and relevant files. Give me one Dockerfile at a time with its repository path, explain each line, and show commands to build and inspect the image from the correct directory. I will run them and paste redacted logs. Help me write .dockerignore and diagnose one intentional build failure. Explain image versus container and what EXPOSE actually does.
 
 ## Checkpoint
 

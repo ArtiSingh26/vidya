@@ -30,7 +30,7 @@ item.textContent = 'A task title';
 
 ## Ask your AI mentor
 
-> Help me build Rupa one file at a time with plain HTML, CSS and JavaScript. Use the actual Karya API contract from its repo. Explain why the browser calls /api rather than a Kubernetes DNS name. Keep the UI very plain and show error handling.
+> Help me build Rupa one file at a time with plain HTML, CSS and JavaScript. Read the actual committed Karya API contract through GitHub if available, or ask me to paste the relevant routes. Give me exact file paths and code to copy into my editor, then guide me through opening the UI and inspecting the browser network tab. Explain why the browser calls /api rather than a Kubernetes DNS name. Keep the UI plain and show error handling.
 
 ## Checkpoint
 

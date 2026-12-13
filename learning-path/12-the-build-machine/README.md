@@ -29,7 +29,7 @@ python -m pytest --junitxml=reports/junit.xml
 
 ## Ask your AI mentor
 
-> Help me build Karya CI in Harness stage by stage. Explain checkout, runner image, dependency installation, test reporting, exit codes, image tags, caching and artifact digests. Verify actual Harness syntax against my account and docs. Once Karya works, give me a challenge to implement Rupa CI myself.
+> Help me build Karya CI in Harness stage by stage. Guide me through the browser interface or show exact supported YAML edits with their Setu file paths. Ask me for the existing pipeline configuration and relevant Karya files if you cannot read them. I'll run each pipeline and share its redacted logs and test results. Explain checkout, runner image, dependency installation, test reporting, exit codes, image tags, caching and artifact digests. Verify actual Harness syntax against my account and docs. Once Karya works, give me a challenge to implement Rupa CI myself.
 
 ## Checkpoint
 

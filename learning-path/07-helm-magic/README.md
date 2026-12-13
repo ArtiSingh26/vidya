@@ -30,7 +30,7 @@ service:
 
 ## Ask your AI mentor
 
-> Help me convert my working Kubernetes manifests into three small Helm charts. Explain Chart.yaml, values.yaml, templates and releases. Keep each release independent, use existing secrets and show lint/template before install. Help me do one upgrade and rollback.
+> Help me convert my working Kubernetes manifests into three small Helm charts. Read the committed manifests if available or ask me to share them. Give me a directory tree and the contents of each new file in small steps. Explain Chart.yaml, values.yaml, templates and releases. Keep each release independent, use existing secrets and show lint/template before install. I'll run the commands, share redacted results and perform one upgrade and rollback myself.
 
 ## Checkpoint
 

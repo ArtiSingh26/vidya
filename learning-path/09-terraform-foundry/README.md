@@ -31,7 +31,7 @@ resource "aws_ecr_repository" "karya" {
 
 ## Ask your AI mentor
 
-> Guide me through Adhara one Terraform resource group at a time. Start with remote state bootstrap, explain state and locking, then ECR, networking, IAM and EC2. Show complete files for the current step, but do not apply without my approval. Explain plan changes and cost before proceeding.
+> Guide me through Adhara one Terraform resource group at a time. Start with remote state bootstrap, explain state and locking, then ECR, networking, IAM and EC2. Show file paths and complete files for the current small step, then give me commands to format, validate and plan from the correct directory. I'll run them and share a redacted summary of the proposed changes, never the state or full saved plan. Explain changes and cost before proceeding. Do not apply without my explicit approval; I will run authorised apply commands myself.
 
 ## Checkpoint
 

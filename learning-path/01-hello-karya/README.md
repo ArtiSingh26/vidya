@@ -39,7 +39,7 @@ def test_health():
 
 ## Ask your AI mentor
 
-> Help me implement only the Karya health endpoint first, then guide me through a pytest test and the four task endpoints in separate small steps. Show file paths and explain requests, responses, status codes and test failures. Do not add authentication or infrastructure.
+> I'm using ChatGPT in my browser. Help me implement only the Karya health endpoint first, then guide me through a pytest test and the four task endpoints in separate small steps. For each file, give me its exact path and copyable contents or a clearly identified edit. Tell me which terminal directory to use, how to run it and what output to expect. I'll report the results before we move on. Explain requests, responses, status codes and test failures. Do not add authentication or infrastructure.
 
 ## Checkpoint
 

@@ -27,7 +27,7 @@ python --version
 
 ## Ask your AI mentor
 
-> Act as my Harness tutor. Check official current documentation and my available plan before guiding me through project setup, GitHub connectors, CI execution and delegate bootstrap. Explain control plane versus runner/delegate. Start with a simple checkout pipeline, no AWS writes. Show the YAML exported by my actual Harness configuration rather than inventing fields.
+> Act as my Harness tutor. I'll operate the Harness and GitHub websites myself while using ChatGPT in another tab. Check official current documentation and my available plan before guiding me through project setup, GitHub connectors, CI execution and delegate bootstrap. Tell me which screen to open, what each setting means and what success looks like. If my screen differs, ask for a redacted screenshot. Explain control plane versus runner/delegate. Start with a simple checkout pipeline, no AWS writes. Ask me to share redacted YAML exported by my actual Harness configuration rather than inventing fields.
 
 ## Checkpoint
 

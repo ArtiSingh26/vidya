@@ -27,7 +27,7 @@ terraform plan -destroy
 
 ## Ask your AI mentor
 
-> Act as a reviewer for my final CI engineering demonstration. Ask me to explain every handoff from PR to running pod and diagnose a simulated failure. Check my evidence against the project acceptance criteria. Help me review cloud costs and prepare a safe cleanup plan, but don't destroy anything without approval.
+> Act as a reviewer for my final CI engineering demonstration. Ask me to explain every handoff from PR to running pod and diagnose a simulated failure. I'll share links to commits and redacted evidence from GitHub, Harness, AWS and my terminal. Check the evidence against the project acceptance criteria and flag anything that is unverified. Help me prepare a copyable PROGRESS.md update, review cloud costs and prepare a safe cleanup plan. I will perform any approved cleanup myself; don't destroy anything without my approval.
 
 ## Checkpoint
 

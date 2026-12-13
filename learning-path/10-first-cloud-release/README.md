@@ -27,7 +27,7 @@ aws ecr get-login-password --region eu-west-1 | docker login --username AWS --pa
 
 ## Ask your AI mentor
 
-> Guide me through a manual deployment to the actual AWS infrastructure I created. Check CPU architecture, private ECR pulls, secret injection and migrations. Explain the exact commands and how to verify each one. Don't expose public app ports.
+> Guide me through a manual deployment to the actual AWS infrastructure I created. Ask for the relevant non-sensitive resource details and chart values; don't assume access to my AWS account or local cluster. Check CPU architecture, private ECR pulls, secret injection and migrations. Give me exact commands with clearly marked placeholders, working directories and verification steps. I'll execute them and share redacted output. Don't expose public app ports or ask for credentials.
 
 ## Checkpoint
 
