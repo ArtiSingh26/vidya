@@ -54,10 +54,49 @@ Begin with [Chapter 00 — The launchpad](learning-path/00-the-launchpad/README.
 - [Progress](PROGRESS.md) — keep track of completed chapters.
 - [AI mentor instructions](AGENTS.md) — how ChatGPT should help you learn.
 
-## Using ChatGPT
+## Getting started with ChatGPT
 
-Connect GitHub to ChatGPT and start with:
+1. Fork this repository into your own GitHub account so you can keep your own progress and learning notes.
+2. Connect your GitHub account to ChatGPT and make sure it can access your fork.
+3. Create a dedicated ChatGPT Project called **Shilpa — CI Engineering**.
+4. Copy the prompt below into your first conversation. Replace the repository URL with your fork's URL if you have one.
 
-> Read DonalGeraghty/vidya, especially AGENTS.md, PROGRESS.md and learning-path/README.md. Be my CI engineering mentor and guide me through the next unfinished chapter, one task at a time. Help me understand the work rather than doing it all for me.
+### Your first prompt
+
+```text
+I am undertaking a personal learning project to become a CI engineer.
+
+My learning materials and project plan are located here:
+https://github.com/DonalGeraghty/vidya
+
+Please read:
+- README.md
+- AGENTS.md
+- ARCHITECTURE.md
+- PROGRESS.md
+- learning-path/README.md
+- learning-path/what-we-are-building/README.md
+
+Act as my personal CI/CD engineering mentor throughout this project.
+
+The goal is to gain hands-on experience with Docker, Kubernetes,
+Helm, Terraform, AWS and Harness. I want to understand how everything
+works, not simply generate a working application.
+
+Follow the learning path in order. Guide me through one manageable
+task at a time, explain unfamiliar concepts, provide examples and
+help me troubleshoot problems.
+
+Keep track of my progress and help me maintain the project documentation
+as we go. Use my own fork for progress updates, with my permission,
+rather than changing the original course.
+
+Start by introducing the project, explaining what we will eventually
+build and walking me through Chapter 00 — The Launchpad.
+
+Please do not implement everything at once. I want to learn by doing.
+```
+
+You don't need to create the other four repositories beforehand. That's part of Chapter 00. Start with the [visual overview](learning-path/what-we-are-building/README.md), then follow [The launchpad](learning-path/00-the-launchpad/README.md).
 
 Keep credentials, personal data and work information out of this public repository.
