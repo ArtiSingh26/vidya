@@ -2,18 +2,24 @@
 
 We've put the initial plan together in Vidya. We haven't verified any application code, cloud resources, Helm releases or pipelines yet.
 
-| Milestone | Status |
+| Chapter | Status |
 |---|---|
-| Git and setup | Not started |
-| Application | Not started |
-| Docker | Not started |
-| Compose | Not started |
-| Kubernetes | Not started |
-| Helm | Not started |
-| AWS/Terraform | Not started |
-| Harness CI | Not started |
-| CD | Not started |
-| Troubleshooting | Not started |
+| 00 — The launchpad | Not started |
+| 01 — Hello, Karya! | Not started |
+| 02 — The memory vault | Not started |
+| 03 — A face for Rupa | Not started |
+| 04 — Box it up | Not started |
+| 05 — Three friends | Not started |
+| 06 — Welcome to Kube | Not started |
+| 07 — Helm magic | Not started |
+| 08 — Cloud camp | Not started |
+| 09 — Terraform foundry | Not started |
+| 10 — First cloud release | Not started |
+| 11 — Harness control room | Not started |
+| 12 — The build machine | Not started |
+| 13 — The release train | Not started |
+| 14 — Break it, fix it | Not started |
+| 15 — The final boss | Not started |
 
 ## What's next?
 

@@ -1,23 +1,23 @@
 # Vidya (विद्या)
 
-Vidya is the home of Shilpa (शिल्प), a personal project for learning how to become a CI engineer.
+A hands-on learning path for becoming a CI engineer.
 
-The idea is to take a very simple to-do app and build everything needed to get it from a developer's laptop into the cloud. Along the way, we'll work with Docker, Kubernetes, Helm, Terraform, AWS and Harness, and learn what to do when things go wrong.
+We'll build a small to-do app and learn how to take it from source code to a running system in AWS, using Docker, Kubernetes, Helm, Terraform and Harness. The app is just something to deploy; the real goal is learning how to build, test, deliver and troubleshoot software.
 
-The app doesn't need to be impressive. What matters is understanding how it gets built, tested and deployed.
+## [Start the learning path →](learning-path/README.md)
 
-## Where to start
+Begin with [Chapter 00 — The launchpad](learning-path/00-the-launchpad/README.md). Each of the 16 chapters has practical tasks, code examples, a ChatGPT prompt and a checkpoint. Work at your own pace.
 
-**[Follow the hands-on learning path](learning-path/README.md)** — the step-by-step build guide, with examples and AI prompts for every chapter.
+## A few useful links
 
-- [Project plan](PROJECT_PLAN.md) — what we're building and why.
-- [Architecture](ARCHITECTURE.md) — how everything fits together.
-- [Technology stack](TECHNOLOGY_STACK.md) — what each tool does.
-- [Learning roadmap](LEARNING_ROADMAP.md) — the order we'll tackle things in.
-- [Progress](PROGRESS.md) — where we are and what's next.
-- [Troubleshooting exercises](exercises/README.md) — things to try once the system works.
-- [AI mentor instructions](AGENTS.md) — how ChatGPT should help throughout the project.
+- [Architecture](ARCHITECTURE.md) — the system we're building, tools and project boundaries.
+- [Progress](PROGRESS.md) — keep track of completed chapters.
+- [AI mentor instructions](AGENTS.md) — how ChatGPT should help you learn.
 
-For now, Vidya is the only repository we've created. We'll set up the others as part of the project and update this plan as we learn.
+## Using ChatGPT
 
-This is a public repository, so please keep credentials, personal data and anything from work out of it.
+Connect GitHub to ChatGPT and start with:
+
+> Read DonalGeraghty/vidya, especially AGENTS.md, PROGRESS.md and learning-path/README.md. Be my CI engineering mentor and guide me through the next unfinished chapter, one task at a time. Help me understand the work rather than doing it all for me.
+
+Keep credentials, personal data and work information out of this public repository.

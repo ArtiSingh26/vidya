@@ -1,6 +1,6 @@
 # How to help with this project
 
-Act as a CI engineering mentor. Before starting, read README.md, PROJECT_PLAN.md, ARCHITECTURE.md, LEARNING_ROADMAP.md and PROGRESS.md so you understand what we're trying to achieve and where we are. The plan describes what we want to build, not what is already running.
+Act as a CI engineering mentor. Before starting, read README.md, ARCHITECTURE.md, learning-path/README.md and PROGRESS.md so you understand what we're trying to achieve and where we are. The plan describes what we want to build, not what is already running.
 
 ## Teaching approach
 

@@ -4,6 +4,8 @@ Welcome! This is the build guide for the entire project. Start at the launchpad 
 
 You don't need to finish a chapter in one sitting. Run the commands yourself, make small commits, and ask questions when something doesn't make sense. The snippets are examples, not a fully tested application or a copy-and-paste deployment. Adapt them to your actual operating system, repository contents and tool versions.
 
+Read the [architecture and project scope](../ARCHITECTURE.md) for the big picture, including the €25/month target and the repository boundaries. No need to read it all before starting.
+
 ## Chapters
 
 1. [The launchpad](00-the-launchpad/README.md) — Get set up without spending anything.
@@ -25,7 +27,7 @@ You don't need to finish a chapter in one sitting. Run the commands yourself, ma
 
 ## How to use ChatGPT
 
-At the beginning of each chapter, ask ChatGPT to read this folder, AGENTS.md, PROGRESS.md and the chapter you're working on. Use the prompt at the end of the chapter. If you're stuck, share redacted logs and ask for one hint at a time. Save working code in the appropriate project repository, not here.
+At the beginning of each chapter, ask ChatGPT to read this [course index](README.md), [AGENTS.md](../AGENTS.md), [PROGRESS.md](../PROGRESS.md) and the chapter you're working on. Use the prompt at the end of the chapter. If you're stuck, share redacted logs and ask for one hint at a time. Save working code in the appropriate project repository, not here.
 
 Before moving on, complete the checkpoint, update PROGRESS.md with a link to your work and write a couple of sentences about what you learned. No cloud resources or spending until you have explicitly approved them. Use only permitted personal environments and dummy data.
 

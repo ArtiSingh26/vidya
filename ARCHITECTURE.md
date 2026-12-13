@@ -1,6 +1,6 @@
 # Architecture
 
-This is how we intend to set things up. Nothing has been deployed yet.
+This is the reference design for the learning path, not a deployed system.
 
 ## How the app works
 
@@ -50,3 +50,83 @@ Adhara builds the infrastructure. Setu handles getting the applications onto it.
 **Harness.** Hosted CI execution may be an option. A CD delegate may run on EC2 or another approved execution environment. Set it up separately before running pipelines that depend on it. Check free-tier limits, connectors and least-privilege AWS authentication.
 
 We're deliberately using one node and one database. They aren't highly available, and that's fine for a learning lab rather than a production service.
+
+## Project scope and boundaries
+
+We'll use a basic to-do app. It only needs to let us add, view, complete and delete tasks. There won't be a login or any AI features.
+
+Rupa is the frontend: plain HTML, CSS and JavaScript served by Nginx. Karya is the backend: a Python FastAPI service with a health endpoint and a PostgreSQL database. We'll use dummy data and keep the app private.
+
+## Repositories
+
+| Repository | What's in it |
+|---|---|
+| rupa | Frontend code, tests and Dockerfile |
+| karya | Backend code, tests, database migrations and Dockerfile |
+| adhara | Terraform, AWS resources and K3s setup |
+| setu | Harness pipelines, Helm charts, Docker Compose and smoke tests |
+| vidya | The plan, learning notes, progress and runbooks |
+
+We'll create the other four repositories as part of the exercises. The application code can be supplied by a developer, leaving the learner to handle packaging, infrastructure and delivery.
+
+Keeping the frontend and backend separate gives us a chance to learn how multiple repositories, builds and services work together.
+
+## What we'll build first
+
+- Run the app locally using Docker and Docker Compose, then move it to Kubernetes and Helm.
+- Use one AWS account and one environment, with K3s on a single EC2 instance. PostgreSQL will run in Kubernetes with persistent storage.
+- Create two ECR image repositories, S3 for Terraform state, IAM permissions, VPC/security groups and EBS storage.
+- Build separate frontend and backend pipelines in Harness, once we've checked that the free tier and execution setup are suitable.
+
+We don't need a load balancer, NAT gateway, EKS, RDS, public app endpoint, custom domain, multiple environments or advanced monitoring yet.
+
+We're aiming to spend less than €25 a month. That's a target, not a hard limit. Practise locally where possible, stop cloud compute when it isn't needed and remember that storage may still cost money. Check current regional prices and set up AWS budget alerts before provisioning anything.
+
+Everything should be manageable from a laptop, without relying on home hardware. Check employer permission and tool availability first; use a personal device and account if necessary.
+
+## How we'll know it works
+
+1. Both applications build and run in Compose, and the backend talks to PostgreSQL.
+2. Helm installs all three workloads in Kubernetes, and task data survives application redeployment.
+3. Terraform can create the AWS lab again from scratch and tear it down safely.
+4. Pull requests trigger tests, and failed tests block releases.
+5. Merges build independently versioned images, publish them to ECR and deploy through Helm.
+6. Smoke tests confirm that the UI, API and database work together. We can investigate and roll back a bad release.
+7. We can explain every step and document the evidence, costs and limitations.
+
+Later we can try Jenkins, EKS, RDS, reusable pipeline templates, security scanning, multiple environments, ingress and load balancing, GitOps and monitoring. We'll add these when there's something specific we want to learn.
+
+## Tools and official documentation
+
+Each tool has a job. We'll learn where it fits as we build the system rather than trying to learn everything at once.
+
+| Technology | Why we're using it |
+|---|---|
+| Git and GitHub | Keep track of changes, raise PRs and trigger builds |
+| HTML, CSS, JS and Nginx | Serve a basic UI and forward API requests |
+| Python, FastAPI and pytest | Run the backend and test it |
+| PostgreSQL | Store tasks |
+| Docker | Package the apps into repeatable images |
+| Docker Compose | Run the frontend, backend and database together locally |
+| Kubernetes (Kind locally, K3s on EC2) | Run containers and manage services, configuration, probes and storage |
+| Helm | Package Kubernetes configurations and manage releases |
+| Harness | Run CI, publish artifacts, deploy and verify releases |
+| Terraform | Create, change and remove AWS infrastructure through code |
+| EC2 and EBS | Provide the server and disk storage |
+| ECR | Store the frontend and backend images |
+| IAM | Manage identities and give them only the permissions they need |
+| VPC and security groups | Control how resources connect and who can reach them |
+| S3 | Store Terraform state remotely |
+| Linux and shell scripting | Administer and troubleshoot the system |
+
+We'll start with Harness and try Jenkins later to see how the two compare. Check current features and costs before setting either up. The repositories have Sanskrit names, but we'll stick to conventional technical names and filenames inside them.
+
+## Useful documentation
+
+- [Harness](https://developer.harness.io/)
+- [Docker](https://docs.docker.com/)
+- [Kubernetes](https://kubernetes.io/docs/)
+- [K3s](https://docs.k3s.io/)
+- [Helm](https://helm.sh/docs/)
+- [Terraform](https://developer.hashicorp.com/terraform/docs)
+- [AWS](https://docs.aws.amazon.com/)
