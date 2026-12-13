@@ -9,7 +9,7 @@ Before starting, take a look at [what we're building](../what-we-are-building/RE
 ## Your mission
 
 1. Check whether personal GitHub, Docker, local virtualisation and AWS are allowed on your laptop. If not, use an approved personal device or environment.
-2. Install or locate Git, an editor, Docker, Python, kubectl, Kind, Helm, Terraform and AWS CLI as needed. Ask your mentor for OS-specific installation steps.
+2. Open ChatGPT in your browser and choose an approved ordinary code editor and terminal. Cursor is not required. Install or locate Git, Docker, Python, kubectl, Kind, Helm, Terraform and AWS CLI as needed. Ask your mentor for OS-specific installation steps.
 3. Clone Vidya. Create a workspace beside it, not inside it.
 4. Create empty repositories rupa, karya, adhara and setu in your own GitHub account or organisation. Agree access with your collaborator.
 5. Learn to make a branch, commit a README and open a PR.
@@ -30,7 +30,7 @@ aws --version
 
 ## Ask your AI mentor
 
-> Read Vidya's AGENTS.md and learning-path/00-the-launchpad/README.md. Ask which OS and tools I have, help me check permissions and install only missing approved tools. Walk me through one repository and PR; let me repeat the rest. Do not create cloud resources.
+> Read Vidya's AGENTS.md and learning-path/00-the-launchpad/README.md. Ask which OS and tools I have, help me check permissions and install only missing approved tools. I am using ChatGPT in a browser. Tell me which terminal or GitHub page to use, give me commands for my OS and ask me to report the output. Walk me through one repository and PR; let me repeat the rest. Do not create cloud resources.
 
 ## Checkpoint
 

@@ -48,7 +48,11 @@ See the complete system before writing any code. The diagrams cover the five rep
 - **14** [Break it, fix it](14-break-it-fix-it/README.md) — Practise troubleshooting like a CI engineer.
 - **15** [The final boss](15-the-final-boss/README.md) — Demonstrate the full delivery lifecycle and clean up.
 
-## How to use ChatGPT
+## How to use ChatGPT in your browser
+
+Keep the course open in GitHub and ChatGPT open in another browser tab. Use your own editor and terminal for the actual engineering work; no Cursor or local AI agent is needed. ChatGPT can read committed code if it has GitHub access, but cannot automatically see your unsaved or uncommitted changes or execute commands on your laptop. If GitHub access isn't available, paste the relevant file contents or upload a non-sensitive copy.
+
+For each task, ask for the repository, directory, file name, copyable code, command and expected result. Run it yourself, then report back with the result. For AWS or Harness, ask for browser walkthroughs and share redacted screenshots if a screen differs. Never paste passwords, tokens, state files, kubeconfigs or work data. At the end of a chapter, ask for a Markdown progress entry to commit to your own fork.
 
 At the beginning of each chapter, ask ChatGPT to read this [course index](README.md), [AGENTS.md](../AGENTS.md), [PROGRESS.md](../PROGRESS.md) and the chapter you're working on. Use the prompt at the end of the chapter. If you're stuck, share redacted logs and ask for one hint at a time. Save working code in the appropriate project repository, not here.
 

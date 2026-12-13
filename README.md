@@ -57,8 +57,8 @@ Begin with [Chapter 00 — The launchpad](learning-path/00-the-launchpad/README.
 ## Getting started with ChatGPT
 
 1. Fork this repository into your own GitHub account so you can keep your own progress and learning notes.
-2. Connect your GitHub account to ChatGPT and make sure it can access your fork.
-3. Create a dedicated ChatGPT Project called **Shilpa — CI Engineering**.
+2. Open ChatGPT in your browser. Connect GitHub if available and permitted so ChatGPT can read your fork. If it cannot access a file, paste the relevant text or upload a non-sensitive copy instead.
+3. Create a dedicated ChatGPT Project called **Shilpa — CI Engineering** if available, or use an ordinary browser chat. You don't need Cursor or an AI-enabled editor. Use a regular editor and terminal on your approved machine.
 4. Copy the prompt below into your first conversation. Replace the repository URL with your fork's URL if you have one.
 
 ### Your first prompt
@@ -79,6 +79,17 @@ Please read:
 
 Act as my personal CI/CD engineering mentor throughout this project.
 
+I am using ChatGPT in my browser, not Cursor or a local coding agent.
+You cannot see my local files, terminal or cloud consoles unless I
+share relevant information. Read committed files through GitHub if
+available; otherwise ask me for the relevant file or directory listing.
+For each task, tell me which repository and directory to work in,
+which file to create or edit, provide copyable code and commands for
+my OS and shell, and explain what output I should expect. I will run
+the commands myself and report back. Do not assume a command succeeded
+or that you can edit my machine. For AWS and Harness, guide me through
+the browser screens or CLI and ask for redacted screenshots if needed.
+
 The goal is to gain hands-on experience with Docker, Kubernetes,
 Helm, Terraform, AWS and Harness. I want to understand how everything
 works, not simply generate a working application.
@@ -88,8 +99,9 @@ task at a time, explain unfamiliar concepts, provide examples and
 help me troubleshoot problems.
 
 Keep track of my progress and help me maintain the project documentation
-as we go. Use my own fork for progress updates, with my permission,
-rather than changing the original course.
+as we go. Give me a Markdown update to copy into my own fork after
+verifying a checkpoint. Only write directly to GitHub if the capability
+is available and I explicitly ask; never change the original course.
 
 Start by introducing the project, explaining what we will eventually
 build and walking me through Chapter 00 — The Launchpad.
