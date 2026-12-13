@@ -8,6 +8,8 @@ The app doesn't need to be impressive. What matters is understanding how it gets
 
 ## Where to start
 
+**[Follow the hands-on learning path](learning-path/README.md)** — the step-by-step build guide, with examples and AI prompts for every chapter.
+
 - [Project plan](PROJECT_PLAN.md) — what we're building and why.
 - [Architecture](ARCHITECTURE.md) — how everything fits together.
 - [Technology stack](TECHNOLOGY_STACK.md) — what each tool does.
