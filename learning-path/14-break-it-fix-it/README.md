@@ -20,6 +20,7 @@ This example illustrates the idea; adapt it to your project and ask your mentor 
 ```bash
 kubectl -n shilpa get pods,svc,pvc
 kubectl -n shilpa describe pod POD_NAME
+kubectl -n shilpa logs POD_NAME
 kubectl -n shilpa logs POD_NAME --previous
 kubectl -n shilpa get events --sort-by=.metadata.creationTimestamp
 helm -n shilpa history karya

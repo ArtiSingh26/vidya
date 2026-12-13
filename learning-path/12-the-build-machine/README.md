@@ -20,6 +20,7 @@ This example illustrates the idea; adapt it to your project and ask your mentor 
 ```bash
 # Example CI test commands (from Karya checkout)
 python -m pip install -r requirements.txt
+mkdir -p reports
 python -m pytest --junitxml=reports/junit.xml
 # On successful main build:
 # tag the image using the checked-out commit SHA.

@@ -9,7 +9,7 @@ Turn the practice manifests into reusable charts.
 1. Create setu/helm/{postgres,karya,rupa}, with Chart.yaml, values.yaml and templates in each.
 2. Move the working manifests into templates, parameterise image repository/tag, ports and resource requests. Keep defaults suitable for local testing.
 3. Reference an existing database Secret rather than templating credentials into Git or Helm release values.
-4. Lint and render each chart before installation. Use a fresh namespace or uninstall the practice manifests safely; avoid conflicts with existing resources and preserve any data you need.
+4. Lint and render each chart before installation. Use a fresh namespace or uninstall the practice manifests safely; avoid conflicts with existing resources and preserve any data you need. If using a fresh namespace, create the database Secret again there and keep all three releases in that namespace.
 5. Install postgres, run migrations, install karya and rupa. Upgrade one application and roll back.
 
 ## A little code to get started

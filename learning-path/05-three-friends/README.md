@@ -7,7 +7,7 @@ Wire everything together with Docker Compose.
 ## Your mission
 
 1. Put compose.yaml and .env.example in setu. Clone the three repos as siblings.
-2. Define postgres, karya and rupa services. Add postgres health check, named data volume and backend database configuration. Apply migrations before testing CRUD.
+2. Define postgres, karya and rupa services. Set explicit image names karya:dev and rupa:dev alongside their build contexts so the next chapter can load these exact tags into Kind. Use a database hostname of postgres in the Compose DATABASE_URL. Add postgres health check, named data volume and backend database configuration. Apply migrations before testing CRUD.
 3. Build from ../karya and ../rupa. Configure Nginx to proxy /api/ to http://karya:8000/ using Compose DNS.
 4. Publish only the frontend to 127.0.0.1:8080. Keep database and backend ports internal.
 5. Run docker compose config (avoid sharing its secret-expanded output), up --build, ps and logs. Test CRUD; stop and restart without removing the volume.
@@ -20,13 +20,15 @@ This example illustrates the idea; adapt it to your project and ask your mentor 
 # compose.yaml excerpt (not the whole file)
 services:
   karya:
+    image: karya:dev
     build: ../karya
     environment:
-      DATABASE_URL: ${DATABASE_URL:?set in local .env}
+      DATABASE_URL: "${DATABASE_URL:?set in local .env}"
     depends_on:
       postgres:
         condition: service_healthy
   rupa:
+    image: rupa:dev
     build: ../rupa
     ports:
       - "127.0.0.1:8080:80"

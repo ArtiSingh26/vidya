@@ -18,13 +18,15 @@ Automate delivery with Harness and Helm.
 This example illustrates the idea; adapt it to your project and ask your mentor about prerequisites or missing pieces before running it.
 
 ```bash
-# Illustrative Helm command, executed with authorised cluster access
+# Illustrative Helm command, executed from Setu with authorised cluster access.
+# Confirm the target context and existing shilpa namespace first.
+# RUPA_REPOSITORY and IMAGE_TAG must refer to the approved CI artifact.
 helm upgrade --install rupa ./helm/rupa \
   --namespace shilpa \
   --set image.repository="$RUPA_REPOSITORY" \
   --set-string image.tag="$IMAGE_TAG" \
   --wait --timeout 5m
-# Check the actual release before choosing a rollback revision.
+# Check the actual release before choosing a rollback revision. Helm --wait is not an application smoke test.
 helm -n shilpa history rupa
 ```
 

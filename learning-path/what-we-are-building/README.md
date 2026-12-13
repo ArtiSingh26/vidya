@@ -42,7 +42,7 @@ flowchart TD
       IAM["🔐 IAM roles"]
     end
     DEV -->|"Git changes"| GH
-    DEV -.->|"Study / record progress"| V
+    DEV -. "Study / record progress" .-> V
     R --> CI
     K --> CI
     S --> CI
@@ -55,8 +55,8 @@ flowchart TD
     A -->|"Terraform execution"| VPC
     A -->|"Provision"| ECR
     A -->|"Read/write state"| STATE
-    IAM -.->|"Authorised access"| ECR
-    IAM -.->|"Authorised access"| STATE
+    IAM -. "Authorised access" .-> ECR
+    IAM -. "Authorised access" .-> STATE
     DEV -->|"Authenticated port-forward"| RP
     classDef repo fill:#E8EAFE,stroke:#626BC7,color:#24264A
     classDef pipe fill:#E0F2FE,stroke:#0284C7,color:#164E63
@@ -84,7 +84,7 @@ flowchart LR
     H["Harness<br/>CI + CD"]
     I["AWS infrastructure"]
     C["Kubernetes releases"]
-    V -.->|"Guides the work"| R
+    V -. "Guides the work" .-> R
     V -.-> K
     V -.-> S
     V -.-> A
@@ -137,7 +137,8 @@ flowchart TB
     end
     TF -->|"Provision resources"| VPC
     TF -->|"Provision registries"| ECR
-    TF <-->|"Read/write state"| S3
+    TF -->|"Write state"| S3
+    S3 -->|"Read state"| TF
     IAM -.-> TF
     IAM -.-> EC
     USER -->|"SSM if feasible or restricted SSH"| EC
@@ -202,9 +203,9 @@ flowchart TD
       end
       PV["PersistentVolume / local storage"]
       PVC --> PV
-      DNS -.->|"Resolve service names"| RP
+      DNS -. "Resolve service names" .-> RP
       DNS -.-> KP
-      API -.->|"Reconcile workloads"| RD
+      API -. "Reconcile workloads" .-> RD
       API -.-> KD
     end
     DISK[("EBS-backed node disk")]
@@ -226,12 +227,12 @@ Each app has its own Helm release, image tag, resource requests, probes as appro
 
 ```mermaid
 sequenceDiagram
-    actor Dev as Developer
+    participant Dev as Developer
     participant Git as GitHub
     participant CI as Harness CI
     participant Reg as AWS ECR
     participant CD as Harness CD
-    participant K as K3s / Helm
+    participant K as Kubernetes and Helm
     Dev->>Git: Open pull request
     Git->>CI: PR trigger
     CI->>CI: Checkout, lint and run tests
@@ -281,7 +282,7 @@ flowchart TD
       M -->|"Yes"| N["Release complete"]
       M -->|"No"| O["Rollback + investigate"]
     end
-    F -.->|"Runtime available"| L
+    F -. "Runtime available" .-> L
     classDef infra fill:#FFF0D7,stroke:#C78321,color:#57370B
     classDef app fill:#DDF5E8,stroke:#32946A,color:#174B36
     class A,B,C,D,E,F,G infra
