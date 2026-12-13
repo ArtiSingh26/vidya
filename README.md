@@ -1,17 +1,21 @@
-# Vidya (विद्या) — Knowledge
+# Vidya (विद्या)
 
-Central learning repository for **Shilpa (शिल्प)**, a hands-on CI engineering training project.
+Vidya is the home of Shilpa (शिल्प), a personal project for learning how to become a CI engineer.
 
-## Objective
-Gain practical experience becoming a CI engineer by independently building, deploying, operating and troubleshooting a complete software delivery system. The application is a deliberately trivial to-do workload, not the product. Learning is the product.
+The idea is to take a very simple to-do app and build everything needed to get it from a developer's laptop into the cloud. Along the way, we'll work with Docker, Kubernetes, Helm, Terraform, AWS and Harness, and learn what to do when things go wrong.
 
-## Start here
-- [Mentor instructions](AGENTS.md) — read first when using an AI tutor.
-- [Project plan](PROJECT_PLAN.md) — scope and constraints.
-- [Architecture](ARCHITECTURE.md) — repository boundaries and runtime.
-- [Technology stack](TECHNOLOGY_STACK.md) — responsibilities.
-- [Learning roadmap](LEARNING_ROADMAP.md) — practical milestones.
-- [Progress](PROGRESS.md) — evidence and next steps.
-- [Failure exercises](exercises/README.md) — troubleshooting practice.
+The app doesn't need to be impressive. What matters is understanding how it gets built, tested and deployed.
 
-This is an initial plan, not an implemented system. Refine it as learning progresses. Only Vidya is being initialized now; creating the remaining repositories is part of the learning journey. Keep this public repository free of credentials, employer information and real personal data.
+## Where to start
+
+- [Project plan](PROJECT_PLAN.md) — what we're building and why.
+- [Architecture](ARCHITECTURE.md) — how everything fits together.
+- [Technology stack](TECHNOLOGY_STACK.md) — what each tool does.
+- [Learning roadmap](LEARNING_ROADMAP.md) — the order we'll tackle things in.
+- [Progress](PROGRESS.md) — where we are and what's next.
+- [Troubleshooting exercises](exercises/README.md) — things to try once the system works.
+- [AI mentor instructions](AGENTS.md) — how ChatGPT should help throughout the project.
+
+For now, Vidya is the only repository we've created. We'll set up the others as part of the project and update this plan as we learn.
+
+This is a public repository, so please keep credentials, personal data and anything from work out of it.
