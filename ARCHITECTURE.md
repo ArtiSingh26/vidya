@@ -1,6 +1,6 @@
 # Architecture
 
-This is the reference design for the learning path, not a deployed system.
+This is the reference design for the learning path, not a deployed system. Start with the [visual end-state overview](learning-path/what-we-are-building/README.md) for a guided tour of the complete system.
 
 ## How the app works
 

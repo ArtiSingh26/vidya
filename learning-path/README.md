@@ -6,6 +6,12 @@ You don't need to finish a chapter in one sitting. Run the commands yourself, ma
 
 Read the [architecture and project scope](../ARCHITECTURE.md) for the big picture, including the €25/month target and the repository boundaries. No need to read it all before starting.
 
+## 🌍 What we're building
+
+**[Explore the full end-state diagrams →](what-we-are-building/README.md)**
+
+See the complete system before writing any code. The diagrams cover the five repositories, AWS networking and services, Kubernetes, security, and the journey from pull request to deployment. Don't worry if some of the boxes are unfamiliar — you'll build them one at a time.
+
 ## Chapters
 
 ### Part I — The Foundations

@@ -4,6 +4,8 @@
 
 Get set up without spending anything.
 
+Before starting, take a look at [what we're building](../what-we-are-building/README.md). You don't need to understand everything yet.
+
 ## Your mission
 
 1. Check whether personal GitHub, Docker, local virtualisation and AWS are allowed on your laptop. If not, use an approved personal device or environment.

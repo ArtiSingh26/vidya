@@ -4,6 +4,10 @@ A hands-on learning path for becoming a CI engineer.
 
 We'll build a small to-do app and learn how to take it from source code to a running system in AWS, using Docker, Kubernetes, Helm, Terraform and Harness. The app is just something to deploy; the real goal is learning how to build, test, deliver and troubleshoot software.
 
+## 🌍 [What we're building](learning-path/what-we-are-building/README.md)
+
+Before you start, explore the finished system: five repositories, CI/CD pipelines, AWS infrastructure and Kubernetes. Eight visual diagrams show how it all fits together.
+
 ## [Start the learning path →](learning-path/README.md)
 
 Begin with [Chapter 00 — The launchpad](learning-path/00-the-launchpad/README.md). Each of the 16 chapters has practical tasks, code examples, a ChatGPT prompt and a checkpoint. Work at your own pace.
