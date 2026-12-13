@@ -1,8 +1,9 @@
 # Architecture
 
-Proposed, not deployed.
+This is how we intend to set things up. Nothing has been deployed yet.
 
-## Runtime
+## How the app works
+
 ```mermaid
 flowchart TD
  B[Browser via authenticated port-forward] --> R[Rupa: Nginx frontend]
@@ -11,9 +12,12 @@ flowchart TD
  P --> V[Persistent volume]
 ```
 
-All workloads run on one K3s cluster on EC2. Rupa also has a ClusterIP service. Nginx proxies API requests using Kubernetes service DNS so the browser does not need access to the private API. Configure path rewriting to match API routes. Access via authenticated kubectl port-forward or SSH tunnel; do not expose the unauthenticated app or database publicly.
+All three workloads will run on the same K3s cluster on EC2. Each has a ClusterIP service. Nginx serves the frontend and forwards requests to /api to the backend using Kubernetes DNS. We'll make sure its path rewriting matches the API routes.
 
-## Delivery
+The browser doesn't need direct access to either the backend or database. We can open the app using an authenticated kubectl port-forward or SSH tunnel rather than paying for a load balancer. Since there is no login, we won't expose the app or database to the internet.
+
+## How code gets deployed
+
 ```mermaid
 flowchart LR
  R[rupa] --> H[Harness CI]
@@ -26,14 +30,23 @@ flowchart LR
  A --> E
  A --> T[S3 state]
 ```
-Adhara creates the platform; Setu deploys applications onto it. An application change does not require Terraform apply. An infrastructure change does not require rebuilding app images.
 
-## Design details to validate
-- One EC2 instance, initially consider 4 GB RAM; size for K3s, PostgreSQL and any Harness delegate. ARM images must match instance architecture. Validate delegate capacity and execution location rather than assuming it fits.
-- Public subnet without NAT for outbound connectivity; restrict inbound access, preferably use SSM where feasible or narrowly restricted SSH. Do not expose Kubernetes API broadly. Disable default K3s ingress/load-balancer components if not needed.
-- S3 state bootstrap, encryption, versioning and supported state locking; protect state and never commit it.
-- ECR permissions and Kubernetes image pull authentication must be explicitly configured and tested, including credential renewal.
-- Helm releases: rupa, karya, postgres; persistent volume claim for database. A local K3s volume is tied to the node; verify disk retention, backups and recovery before destroying infrastructure.
-- Use Kubernetes Secrets for lab credentials, provision securely, limit RBAC; base64 is not encryption. No secrets in Helm values in Git.
-- Harness CI execution may use hosted build infrastructure if available; CD delegate may run on EC2 or another approved execution environment. Bootstrap delegate separately from pipelines that require it. Validate free-tier limits, connector setup and least-privilege AWS authentication.
-- Single node and database are deliberately not highly available. This is a learning lab, not production.
+Adhara builds the infrastructure. Setu handles getting the applications onto it. This means we can change the frontend without running Terraform, and resize the server without rebuilding the app.
+
+## Things to work out as we build
+
+**The server.** Start by considering an EC2 instance with 4 GB of RAM. It needs enough memory for K3s, PostgreSQL and possibly a Harness delegate. Check the delegate's requirements and where it will run. If we choose ARM, both application images need to support that architecture.
+
+**Networking.** We'll use a public subnet for outbound access without a NAT gateway, but restrict inbound access. Prefer SSM where feasible or narrowly restricted SSH. Don't expose the Kubernetes API broadly. Disable the default K3s ingress and load-balancer components if we aren't using them.
+
+**Terraform state.** Bootstrap an S3 backend with encryption, versioning and supported state locking. Keep the state protected and out of Git.
+
+**Images.** Work out how the cluster pulls private ECR images, and test that authentication still works when credentials need renewing.
+
+**Helm and storage.** Use separate releases for Rupa, Karya and PostgreSQL. The database needs a persistent volume claim. K3s local volumes are tied to the node, so check disk retention, backups and recovery before destroying infrastructure.
+
+**Secrets.** Use Kubernetes Secrets for the lab, inject them securely and restrict access through RBAC. Base64 isn't encryption, and credentials shouldn't appear in Helm values in Git.
+
+**Harness.** Hosted CI execution may be an option. A CD delegate may run on EC2 or another approved execution environment. Set it up separately before running pipelines that depend on it. Check free-tier limits, connectors and least-privilege AWS authentication.
+
+We're deliberately using one node and one database. They aren't highly available, and that's fine for a learning lab rather than a production service.
