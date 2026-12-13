@@ -65,7 +65,7 @@ Rupa is the frontend: plain HTML, CSS and JavaScript served by Nginx. Karya is t
 | karya | Backend code, tests, database migrations and Dockerfile |
 | adhara | Terraform, AWS resources and K3s setup |
 | setu | Harness pipelines, Helm charts, Docker Compose and smoke tests |
-| vidya | The plan, learning notes, progress and runbooks |
+| vidya | The learning path, architecture, progress and learning notes |
 
 We'll create the other four repositories as part of the exercises. The application code can be supplied by a developer, leaving the learner to handle packaging, infrastructure and delivery.
 
@@ -130,3 +130,14 @@ We'll start with Harness and try Jenkins later to see how the two compare. Check
 - [Helm](https://helm.sh/docs/)
 - [Terraform](https://developer.hashicorp.com/terraform/docs)
 - [AWS](https://docs.aws.amazon.com/)
+
+## Recording decisions
+
+Use this section to record the reasoning behind architecture choices, so we remember why we did something when we come back to it later.
+
+For each decision, note the date, what problem we were trying to solve, the options we considered, what we chose, the trade-offs and whether the decision still stands.
+
+So far we've agreed to keep the frontend and backend separate, split infrastructure from delivery, include Helm from the start, use one low-cost K3s node and avoid a load balancer. Harness is our first choice if it proves suitable, and Vidya is where we'll document everything.
+
+We can revisit any of these choices as we learn.
+

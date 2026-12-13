@@ -8,22 +8,39 @@ Read the [architecture and project scope](../ARCHITECTURE.md) for the big pictur
 
 ## Chapters
 
-1. [The launchpad](00-the-launchpad/README.md) — Get set up without spending anything.
-2. [Hello, Karya!](01-hello-karya/README.md) — Build the smallest backend and learn what a test does.
-3. [The memory vault](02-the-memory-vault/README.md) — Give Karya a real PostgreSQL database.
-4. [A face for Rupa](03-a-face-for-rupa/README.md) — Give the API a small browser interface.
-5. [Box it up](04-box-it-up/README.md) — Write Dockerfiles for both applications.
-6. [Three friends](05-three-friends/README.md) — Wire everything together with Docker Compose.
-7. [Welcome to Kube](06-welcome-to-kube/README.md) — Move the three containers into local Kubernetes.
-8. [Helm magic](07-helm-magic/README.md) — Turn the practice manifests into reusable charts.
-9. [Cloud camp](08-cloud-camp/README.md) — Understand AWS and costs before creating resources.
-10. [Terraform foundry](09-terraform-foundry/README.md) — Build the infrastructure as code.
-11. [First cloud release](10-first-cloud-release/README.md) — Deploy manually once before automating.
-12. [Harness control room](11-harness-control-room/README.md) — Set up CI execution and understand the moving parts.
-13. [The build machine](12-the-build-machine/README.md) — Create independent CI pipelines for Karya and Rupa.
-14. [The release train](13-the-release-train/README.md) — Automate delivery with Harness and Helm.
-15. [Break it, fix it](14-break-it-fix-it/README.md) — Practise troubleshooting like a CI engineer.
-16. [The final boss](15-the-final-boss/README.md) — Demonstrate the full delivery lifecycle and clean up.
+### Part I — The Foundations
+
+- **00** [The launchpad](00-the-launchpad/README.md) — Get set up without spending anything.
+- **01** [Hello, Karya!](01-hello-karya/README.md) — Build the smallest backend and learn what a test does.
+- **02** [The memory vault](02-the-memory-vault/README.md) — Give Karya a real PostgreSQL database.
+- **03** [A face for Rupa](03-a-face-for-rupa/README.md) — Give the API a small browser interface.
+
+### Part II — Into the Containers
+
+- **04** [Box it up](04-box-it-up/README.md) — Write Dockerfiles for both applications.
+- **05** [Three friends](05-three-friends/README.md) — Wire everything together with Docker Compose.
+
+### Part III — The Kubernetes Journey
+
+- **06** [Welcome to Kube](06-welcome-to-kube/README.md) — Move the three containers into local Kubernetes.
+- **07** [Helm magic](07-helm-magic/README.md) — Turn the practice manifests into reusable charts.
+
+### Part IV — Into the Cloud
+
+- **08** [Cloud camp](08-cloud-camp/README.md) — Understand AWS and costs before creating resources.
+- **09** [Terraform foundry](09-terraform-foundry/README.md) — Build the infrastructure as code.
+- **10** [First cloud release](10-first-cloud-release/README.md) — Deploy manually once before automating.
+
+### Part V — The Pipeline Engineer
+
+- **11** [Harness control room](11-harness-control-room/README.md) — Set up CI execution and understand the moving parts.
+- **12** [The build machine](12-the-build-machine/README.md) — Create independent CI pipelines for Karya and Rupa.
+- **13** [The release train](13-the-release-train/README.md) — Automate delivery with Harness and Helm.
+
+### Part VI — The Engineering Challenge
+
+- **14** [Break it, fix it](14-break-it-fix-it/README.md) — Practise troubleshooting like a CI engineer.
+- **15** [The final boss](15-the-final-boss/README.md) — Demonstrate the full delivery lifecycle and clean up.
 
 ## How to use ChatGPT
 

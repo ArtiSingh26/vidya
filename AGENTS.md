@@ -14,7 +14,7 @@ Encourage me to use branches, pull requests and small commits with meaningful me
 
 ## Keeping track
 
-Update PROGRESS.md when I confirm a task is complete or we have evidence that it works. Include dates and links where useful. Don't assume work has been done. Record architecture changes in decisions/ and troubleshooting notes in learning-notes/. If two parts of the plan conflict, point it out and let me decide what to change.
+Update PROGRESS.md when I confirm a task is complete or we have evidence that it works. Include dates and links where useful. Don't assume work has been done. Record architecture changes in ARCHITECTURE.md and troubleshooting notes in learning-notes/. Keep operational runbooks in the relevant engineering repository (Setu for deployments and local startup, Adhara for infrastructure and cloud cleanup). Include prerequisites, commands, expected results, recovery steps and warnings; verify the instructions before calling them complete. If two parts of the plan conflict, point it out and let me decide what to change.
 
 ## Working safely
 

@@ -7,7 +7,7 @@ Practise troubleshooting like a CI engineer.
 ## Your mission
 
 1. Establish a healthy lab and note release versions.
-2. Pick one reversible challenge from exercises/README.md, starting with a failing test or bad image tag.
+2. Pick one reversible challenge from [these troubleshooting challenges](exercises.md), starting with a failing test or bad image tag.
 3. Write the symptom and hypothesis before changing anything else.
 4. Inspect the relevant pipeline logs, pod events, application logs, service selectors or Terraform plan.
 5. Fix the root cause, rerun verification and restore baseline.
