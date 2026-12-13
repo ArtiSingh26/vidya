@@ -254,7 +254,7 @@ sequenceDiagram
             CD-->>Git: Record release status where configured
         end
     else Checks fail
-        CI-->>Dev: Fix the failure; no release
+        CI-->>Dev: Fix the failure (no release)
     end
 ```
 
