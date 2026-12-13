@@ -4,6 +4,8 @@
 
 Understand AWS and costs before creating resources.
 
+Start with [the Shilpa cost estimate](../../COSTS.md). Recheck the assumptions and current prices before approving any resources.
+
 ## Your mission
 
 1. Set up a personal AWS account only if authorised; enable MFA and avoid root credentials for routine work.

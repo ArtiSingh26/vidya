@@ -71,6 +71,10 @@ We'll create the other four repositories as part of the exercises. The applicati
 
 Keeping the frontend and backend separate gives us a chance to learn how multiple repositories, builds and services work together.
 
+## Cost estimate
+
+See [COSTS.md](COSTS.md) for the itemised service inventory, continuous and intermittent operation estimates, and budget assumptions. The €25 target assumes intermittent use, not a continuously running server.
+
 ## What we'll build first
 
 - Run the app locally using Docker and Docker Compose, then move it to Kubernetes and Helm.

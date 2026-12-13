@@ -4,6 +4,8 @@
 
 Build the infrastructure as code.
 
+Compare the resources in your Terraform plan against [the cost inventory](../../COSTS.md) before applying.
+
 ## Your mission
 
 1. In adhara add .gitignore for .terraform/, state, plans and secret tfvars; commit .terraform.lock.hcl.

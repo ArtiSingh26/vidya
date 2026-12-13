@@ -50,6 +50,8 @@ Begin with [Chapter 00 — The launchpad](learning-path/00-the-launchpad/README.
 
 ## A few useful links
 
+- [Costs](COSTS.md) — estimated monthly running costs and every service accounted for.
+
 - [Architecture](ARCHITECTURE.md) — the system we're building, tools and project boundaries.
 - [Progress](PROGRESS.md) — keep track of completed chapters.
 - [AI mentor instructions](AGENTS.md) — how ChatGPT should help you learn.

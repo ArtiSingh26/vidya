@@ -112,6 +112,8 @@ The frontend and backend are deliberately separate. You get two build contexts, 
 
 ## 3. ☁️ Inside AWS
 
+See [the full cost breakdown](../../COSTS.md) for the estimated price of every AWS component and the rest of the delivery stack.
+
 ```mermaid
 flowchart TB
     TF["Terraform CLI / approved execution"]

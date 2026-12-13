@@ -4,6 +4,8 @@
 
 Set up CI execution and understand the moving parts.
 
+Review [the Harness cost assumptions](../../COSTS.md#harness-confirm-the-free-allowance-before-building) and verify your actual plan and usage limits before enabling execution.
+
 ## Your mission
 
 1. Check the current Harness free tier, CI build infrastructure, connectors, delegate requirements and available deployment types.

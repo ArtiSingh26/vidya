@@ -12,6 +12,8 @@ Read the [architecture and project scope](../ARCHITECTURE.md) for the big pictur
 
 See the complete system before writing any code. The diagrams cover the five repositories, AWS networking and services, Kubernetes, security, and the journey from pull request to deployment. Don't worry if some of the boxes are unfamiliar — you'll build them one at a time.
 
+For a breakdown of every service and estimated monthly bills, see [What will Shilpa cost?](../COSTS.md).
+
 ## Chapters
 
 ### Part I — The Foundations
