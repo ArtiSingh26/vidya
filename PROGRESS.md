@@ -1,6 +1,6 @@
-# Progress
+# Where we are
 
-Initial baseline: planning only. Vidya initialized; no application, cloud resources, Helm releases or pipelines verified.
+We've put the initial plan together in Vidya. We haven't verified any application code, cloud resources, Helm releases or pipelines yet.
 
 | Milestone | Status |
 |---|---|
@@ -15,6 +15,14 @@ Initial baseline: planning only. Vidya initialized; no application, cloud resour
 | CD | Not started |
 | Troubleshooting | Not started |
 
-Next action: learner reads the plan, confirms work laptop permissions and tool availability, then creates Rupa, Karya, Adhara and Setu as appropriate. Record evidence with dates and links; update only after verification.
+## What's next?
 
-Open decisions: Harness free-tier suitability and delegate location, OS/tooling restrictions, AWS instance architecture and size, access method, secret injection and storage retention. No cloud expenditure authorized by this plan.
+Read through the plan, check what tools and permissions are available on the work laptop, and then start creating Rupa, Karya, Adhara and Setu as needed.
+
+Update this page as we finish tasks. Include dates, links and evidence where possible, and only mark work complete once it's verified.
+
+## Things we haven't decided yet
+
+We still need to check the Harness free tier and where its delegate should run, what the laptop OS and permissions allow, which EC2 instance architecture and size to use, how to access the cluster, how to inject secrets and how to retain storage. We'll work these out when we get to them.
+
+We haven't approved any cloud spending yet.
