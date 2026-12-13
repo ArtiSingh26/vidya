@@ -1,5 +1,7 @@
 # Learning roadmap
 
+The [hands-on learning path](learning-path/README.md) expands this roadmap into numbered build chapters. Use it as the main implementation guide.
+
 There's no fixed deadline for this project. We'll work through small tasks and move on when we can demonstrate that something works and explain why.
 
 | Step | What we'll do | How to check it |
