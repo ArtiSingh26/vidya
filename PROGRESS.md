@@ -17,7 +17,7 @@ We've put the initial plan together in Vidya. We haven't verified any applicatio
 
 ## What's next?
 
-Read through the plan, check what tools and permissions are available on the work laptop, and then start creating Rupa, Karya, Adhara and Setu as needed.
+Start with [chapter 00 — The launchpad](learning-path/00-the-launchpad/README.md). Check what tools and permissions are available on the laptop, then create Rupa, Karya, Adhara and Setu as described in the chapter.
 
 Update this page as we finish tasks. Include dates, links and evidence where possible, and only mark work complete once it's verified.
 
