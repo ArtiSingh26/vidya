@@ -1,39 +1,52 @@
-# Project plan — Shilpa
+# Shilpa — project plan
 
-Status: initial design, subject to refinement.
+This is our starting plan. We'll change it as we learn more.
 
-## Goal
-Hands-on learning to become a CI engineer, with supporting CD, cloud and infrastructure skills. Success is independent competence, not a feature-rich application.
+## What we want to achieve
 
-## Workload
-A no-login to-do application: create, list, complete and delete tasks. Frontend (Rupa) is plain HTML/CSS/JavaScript served by Nginx. Backend (Karya) is Python FastAPI with PostgreSQL and a health endpoint. Use synthetic data. Keep application access private.
+The goal is to gain hands-on experience to become a CI engineer. We'll also learn how continuous delivery, cloud infrastructure and Kubernetes fit into that role. By the end, we should be able to build and troubleshoot the delivery process ourselves.
 
-## Repository boundaries
-| Repo | Responsibility |
+## The application
+
+We'll use a basic to-do app. It only needs to let us add, view, complete and delete tasks. There won't be a login or any AI features.
+
+Rupa is the frontend: plain HTML, CSS and JavaScript served by Nginx. Karya is the backend: a Python FastAPI service with a health endpoint and a PostgreSQL database. We'll use dummy data and keep the app private.
+
+## Repositories
+
+| Repository | What's in it |
 |---|---|
-| rupa | Frontend source, tests, Dockerfile |
-| karya | Backend source, tests, migrations, Dockerfile |
-| adhara | Terraform, AWS infrastructure and K3s bootstrap |
-| setu | Harness pipeline definitions, Helm charts, local Compose and smoke tests |
-| vidya | Plan, documentation, learning evidence and runbooks |
+| rupa | Frontend code, tests and Dockerfile |
+| karya | Backend code, tests, database migrations and Dockerfile |
+| adhara | Terraform, AWS resources and K3s setup |
+| setu | Harness pipelines, Helm charts, Docker Compose and smoke tests |
+| vidya | The plan, learning notes, progress and runbooks |
 
-Only Vidya is created at this stage. Other repos are learner tasks. The developer may provide simple app code while the learner owns packaging, delivery and infrastructure. Separate frontend and backend deliberately to teach multi-repo builds and service wiring.
+We'll create the other four repositories as part of the exercises. The application code can be supplied by a developer, leaving the learner to handle packaging, infrastructure and delivery.
 
-## MVP
-- Docker and Compose locally, then Kubernetes and Helm.
-- One AWS account, one environment, one EC2 instance running K3s, PostgreSQL in Kubernetes with persistent storage, two ECR image repositories, S3 remote Terraform state, IAM, VPC/security groups and EBS.
-- Harness CI/CD (subject to free-tier and execution feasibility); independent frontend and backend pipelines.
-- No load balancer, NAT gateway, EKS, RDS, public app endpoint, login, AI, custom domain, multiple environments or advanced observability.
-- Target under EUR 25/month, not a guaranteed cap. Use local practice and stop cloud compute when not needed; persistent resources may continue billing. Review current regional prices and set budgets before provisioning.
-- Work from a laptop, without home hardware dependencies. Employer permission and local tooling availability are prerequisites; use a personal device/account if required.
+Keeping the frontend and backend separate gives us a chance to learn how multiple repositories, builds and services work together.
 
-## Acceptance criteria
-1. Both applications build and run locally in Compose and communicate with PostgreSQL.
-2. Helm installs the three workloads in Kubernetes; task data survives application redeployment.
-3. Terraform provisions a reproducible AWS lab and supports safe teardown.
-4. Pull requests trigger tests; failures prevent release.
-5. Merges build independently versioned images, publish to ECR and deploy with Helm.
-6. Smoke tests verify UI/API/database flow; a broken release can be diagnosed and rolled back.
-7. Learner explains each step and documents evidence, costs, and limitations.
+## What we'll build first
 
-Future: Jenkins comparison, EKS/RDS migration, reusable templates, security scanning, multiple environments, ingress/load balancing, GitOps and monitoring. Add only when the corresponding learning objective justifies it.
+- Run the app locally using Docker and Docker Compose, then move it to Kubernetes and Helm.
+- Use one AWS account and one environment, with K3s on a single EC2 instance. PostgreSQL will run in Kubernetes with persistent storage.
+- Create two ECR image repositories, S3 for Terraform state, IAM permissions, VPC/security groups and EBS storage.
+- Build separate frontend and backend pipelines in Harness, once we've checked that the free tier and execution setup are suitable.
+
+We don't need a load balancer, NAT gateway, EKS, RDS, public app endpoint, custom domain, multiple environments or advanced monitoring yet.
+
+We're aiming to spend less than €25 a month. That's a target, not a hard limit. Practise locally where possible, stop cloud compute when it isn't needed and remember that storage may still cost money. Check current regional prices and set up AWS budget alerts before provisioning anything.
+
+Everything should be manageable from a laptop, without relying on home hardware. Check employer permission and tool availability first; use a personal device and account if necessary.
+
+## How we'll know it works
+
+1. Both applications build and run in Compose, and the backend talks to PostgreSQL.
+2. Helm installs all three workloads in Kubernetes, and task data survives application redeployment.
+3. Terraform can create the AWS lab again from scratch and tear it down safely.
+4. Pull requests trigger tests, and failed tests block releases.
+5. Merges build independently versioned images, publish them to ECR and deploy through Helm.
+6. Smoke tests confirm that the UI, API and database work together. We can investigate and roll back a bad release.
+7. We can explain every step and document the evidence, costs and limitations.
+
+Later we can try Jenkins, EKS, RDS, reusable pipeline templates, security scanning, multiple environments, ingress and load balancing, GitOps and monitoring. We'll add these when there's something specific we want to learn.
