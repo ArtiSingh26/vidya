@@ -1,19 +1,21 @@
-# Failure exercises
+# Things to break and fix
 
-Perform only in the isolated lab, using synthetic data and reversible changes. For each exercise, record symptoms, hypothesis, logs/commands, root cause, fix, prevention and proof of recovery.
+Once the system works, deliberately introduce small problems and practise working out what happened. This is a chance to get comfortable with the sorts of failures that happen in CI and deployments.
 
-| Exercise | Target skill |
+| Try this | What you'll learn |
 |---|---|
-| Introduce failing unit test | CI quality gate |
-| Break Dockerfile | Build logs and exit codes |
-| Reference nonexistent image tag | Artifact traceability / ImagePullBackOff |
-| Use wrong image architecture | Build platform diagnosis |
-| Deny a narrowly scoped test IAM permission | Access debugging |
-| Misconfigure application environment | CrashLoopBackOff and logs |
-| Break Nginx upstream service name | Kubernetes DNS and service wiring |
-| Make database temporarily unavailable | Dependency and readiness diagnosis |
-| Supply invalid Helm values | Template validation |
-| Deploy a broken app release | Smoke checks and rollback |
-| Change disposable infrastructure outside Terraform | Drift detection |
+| Make a unit test fail | How CI quality gates stop a bad build |
+| Break a Dockerfile | Reading build logs and exit codes |
+| Use an image tag that doesn't exist | Artifact traceability and ImagePullBackOff |
+| Use an image built for the wrong architecture | Diagnosing platform mismatches |
+| Deny a narrowly scoped test IAM permission | Investigating access errors |
+| Set an incorrect application environment variable | Diagnosing CrashLoopBackOff and reading logs |
+| Break the Nginx upstream service name | Kubernetes DNS and service connectivity |
+| Temporarily stop the database | Dependency and readiness problems |
+| Give Helm invalid values | Validating deployment templates |
+| Deploy a broken app release | Smoke tests and rollback |
+| Change disposable infrastructure outside Terraform | Detecting drift |
 
-Start with a known-good baseline. Never intentionally expose secrets or public endpoints, or perform destructive tests on shared or employer systems. Restore the lab after each exercise.
+Start from a working baseline and use only the isolated lab, dummy data and reversible changes. Write down what you noticed, your first theory, the logs and commands you used, the actual cause, how you fixed it, how to prevent it and how you know it works again.
+
+Restore the lab after each exercise. Never expose secrets or public endpoints, or run destructive experiments against shared or employer systems.
