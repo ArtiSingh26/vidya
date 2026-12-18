@@ -76,3 +76,43 @@ Install approved tools when required by subsequent chapters.
 - Work laptop permissions: All done.
 
 No cloud resources created.
+
+## Chapter 01 — Hello, Karya!
+
+### Achievements
+
+- Created a Python 3.12 virtual environment.
+- Built a REST API using FastAPI and Uvicorn.
+- Implemented five API endpoints:
+  - GET /health
+  - GET /tasks
+  - POST /tasks
+  - PATCH /tasks/{id}
+  - DELETE /tasks/{id}
+- Used Pydantic for request validation.
+- Implemented temporary in-memory task storage.
+- Wrote seven automated tests using pytest and TestClient.
+- All seven tests passed.
+- Pinned dependencies in requirements.txt.
+- Created and merged the Karya implementation PR.
+
+### What I learned
+
+- How FastAPI processes HTTP requests and responses.
+- The difference between pytest, TestClient and HTTPX.
+- HTTP status codes: 200, 201, 204, 404 and 422.
+- Positive and negative API testing.
+- How to investigate assertion failures and distinguish application bugs from incorrect test expectations.
+- Why dependency pinning is important for reproducible CI/CD builds.
+- Why in-memory storage is not persistent: application restarts discard the task list.
+
+### Known issues
+
+- Starlette reports an HTTPX deprecation warning. Existing tests pass and pip check reports no broken requirements.
+
+### Evidence
+
+- Repository: https://github.com/ArtiSingh26/karya
+- Merged PR: [Insert PR URL]
+- Automated tests: 7 passed.
+- Restart experiment: [Record observed result]
