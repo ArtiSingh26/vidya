@@ -116,3 +116,47 @@ No cloud resources created.
 - Merged PR: [Insert PR URL]
 - Automated tests: 7 passed.
 - Restart experiment: [Record observed result]
+
+## Chapter 02 — The Memory Vault
+
+**Status: Completed**
+
+### Achievements
+
+- Downloaded and ran PostgreSQL 16 using Docker.
+- Configured a named Docker volume (`karya_pgdata`) for persistent storage.
+- Configured database credentials using environment variables.
+- Created and executed a version-controlled SQL migration (`migrations/001_tasks.sql`).
+- Integrated FastAPI with PostgreSQL using psycopg.
+- Replaced in-memory CRUD operations with parameterised SQL queries.
+- Implemented the `/ready` endpoint to verify database connectivity.
+- Verified liveness and readiness behaviour during database failure and recovery.
+- Created a separate disposable PostgreSQL test container.
+- Implemented shared pytest fixtures using `conftest.py` and monkeypatch.
+- Successfully executed all nine automated tests.
+- Verified test isolation and data persistence after database restart.
+- Pinned new dependencies in `requirements.txt`.
+- Cleaned up the disposable test container.
+- Created and merged the Chapter 02 pull request.
+
+### What I learned
+
+- Docker images, containers, named volumes and port mapping.
+- Persistent storage and container lifecycle management.
+- Database connectivity using psycopg.
+- Environment variables and secure credential management.
+- Version-controlled database migrations.
+- Parameterised SQL and SQL injection prevention.
+- Database transactions and Python context managers.
+- Difference between liveness and readiness checks.
+- Database integration testing and test isolation.
+- Shared pytest fixtures, monkeypatch and simulated database failures.
+
+### Evidence
+
+- Repository: https://github.com/ArtiSingh26/karya
+- Merged PR: [Insert Chapter 02 PR URL]
+- Automated tests: 9 passed.
+- Database persistence: Verified.
+- Test isolation: Verified.
+- Cloud resources created: None.
